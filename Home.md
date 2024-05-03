@@ -1,4 +1,7 @@
-Welcome to the ASD-0224-P1-G1-Vaultwarden wiki!
+# Automating deployment and installation of Vaultwarden
 
+# Goal 
+The objective of the project is to automate the installation process of Vaultwarden on a server.
 
-First commit for the wiki
+# How use the project 
+
